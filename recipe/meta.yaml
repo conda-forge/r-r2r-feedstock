@@ -3,7 +3,7 @@
 
 package:
   name: r-r2r
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1f8031907567790f9cb03f5dfc404862d8356ebdab32e0c1187110a6988fb61b
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
